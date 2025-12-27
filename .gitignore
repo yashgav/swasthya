@@ -1,0 +1,33 @@
+# Dependency directories
+node_modules/
+
+# Build outputs
+build/
+dist/
+coverage/
+.tmp/
+.cache/
+
+# Logs
+npm-debug.log*
+yarn-error.log*
+logs/
+*.log
+
+# OS / Editor junk
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Env files (never commit secrets)
+.env
+*.env
+backend/.env
+frontend/.env
+
+# Frontend tooling caches
+frontend/.parcel-cache/
+frontend/.vite/
+
+# Misc
+*.swp

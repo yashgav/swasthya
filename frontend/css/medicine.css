@@ -1,0 +1,87 @@
+body {
+  background: #eef1f7;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+.container {
+  max-width: 1150px;
+}
+
+.navbar {
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.18);
+}
+
+.scan-box {
+  border-radius: 20px;
+  padding: 22px;
+  background: linear-gradient(180deg, #fff, #f7f8fd);
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.12);
+  border: 1px solid #e5e7eb;
+  height: 360px;
+}
+
+.medicine-box {
+  border-radius: 22px;
+  padding: 20px;
+  background: #fff;
+  box-shadow: 0 10px 32px rgba(0, 0, 0, 0.14);
+  border: 1px solid #e5e7eb;
+  height: 360px;
+  display: flex;
+  flex-direction: column;
+}
+
+#detailsContent {
+  margin-top: 8px;
+  padding-right: 6px;
+  overflow-y: auto;
+  max-height: 255px;
+}
+
+#detailsContent::-webkit-scrollbar {
+  width: 6px;
+}
+
+#detailsContent::-webkit-scrollbar-thumb {
+  background: #94a3b8;
+  border-radius: 10px;
+}
+
+#medName {
+  color: #0f172a;
+}
+
+#medInfo {
+  color: #334155;
+  line-height: 1.6;
+}
+
+.alt-card {
+  border-radius: 20px;
+  padding: 14px;
+  background: white;
+  border: 1px solid #e5e7eb;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, .1);
+  transition: .25s;
+  cursor: pointer;
+}
+
+.alt-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 14px 28px rgba(0, 0, 0, .18);
+  border-color: #4f46e5;
+}
+
+.alt-img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 16px;
+}
+
+footer {
+  background: #020617;
+  color: #e5e7eb;
+  padding: 26px 0;
+  margin-top: 45px;
+}
